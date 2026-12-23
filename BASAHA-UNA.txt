@@ -1,0 +1,7 @@
+1. script.google.com (jmbtech1.0@gmail.com) > New project.
+2. I-paste ang 1-apps-script/Code.gs sa Code.gs.
+3. + > HTML > nganli og Index > i-paste ang 1-apps-script/Index.html.
+4. Deploy > New deployment > Web app. Execute as: Me. Access: Anyone.
+5. Kopyaha ang link nga nahuman sa /exec ug i-test.
+6. Ibutang ang link sa LINK sa 2-github/index.html.
+7. I-upload kana nga index.html (gamay nga i) sa GitHub repo.
